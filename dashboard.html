@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LearnHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-logo">
+                <a href="index.html">LearnHub</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+                <li class="nav-item"><a href="courses.html" class="nav-link"><i class="fas fa-book"></i> Courses</a></li>
+                <li class="nav-item"><a href="blog.html" class="nav-link"><i class="fas fa-blog"></i> Blog</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                <li class="nav-item"><a href="profile.html" class="nav-link"><i class="fas fa-user"></i> Profile</a></li>
+                <li class="nav-item"><a href="dashboard.html" class="nav-link active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Page Content -->
+    <main class="container">
+        <h1 class="section-title">Dashboard</h1>
+        <div class="dashboard">
+            <div class="dashboard-sidebar">
+                <ul class="dashboard-nav">
+                    <li><a href="#" class="active" data-tab="overview">Overview</a></li>
+                    <li><a href="#" data-tab="my-courses">My Courses</a></li>
+                    <li><a href="#" data-tab="wishlist">Wishlist</a></li>
+                    <li><a href="#" data-tab="certificates">Certificates</a></li>
+                    <li><a href="#" data-tab="settings">Settings</a></li>
+                </ul>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="tab-content active" id="overview-tab">
+                    <h2>Welcome back, John!</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Enrolled Courses</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">12</div>
+                            <div class="stat-label">Hours Learned</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Certificates</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">75%</div>
+                            <div class="stat-label">Completion Rate</div>
+                        </div>
+                    </div>
+
+                    <h3>Continue Learning</h3>
+                    <div class="continue-learning">
+                        <!-- Courses will be loaded here -->
+                    </div>
+
+                    <h3>Recent Activity</h3>
+                    <div class="recent-activity">
+                        <!-- Activity will be loaded here -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="my-courses-tab">
+                    <h2>My Courses</h2>
+                    <div class="my-courses-grid">
+                        <!-- Enrolled courses will be shown here -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="wishlist-tab">
+                    <h2>Wishlist</h2>
+                    <div class="wishlist-grid">
+                        <!-- Wishlist courses will be shown here -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="certificates-tab">
+                    <h2>My Certificates</h2>
+                    <div class="certificates-grid">
+                        <!-- Certificates will be shown here -->
+                    </div>
+                </div>
+
+                <div class="tab-content" id="settings-tab">
+                    <h2>Account Settings</h2>
+                    <div class="settings-form">
+                        <!-- Settings form will be here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>LearnHub</h3>
+                    <p>Your platform for quality online education. Learn without limits.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>123 Education Street, Learning City, 10001</p>
+                    <p>Email: info@learnhub.com</p>
+                    <p>Phone: +1 (555) 123-4567</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 LearnHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript ফাইল লিঙ্ক -->
+    <script src="css/js/script.js"></script>
+    <script src="css/js/dashboard.js"></script>
+
+</body>
+</html>
